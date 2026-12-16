@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-07)
+## Unreleased (2026-12-16)
 
 <section class="issues">
 
@@ -24,6 +24,7 @@ This release closes the following issue:
 
 <details>
 
+-   [`a1eca36`](https://github.com/stdlib-js/stdlib/commit/a1eca36eb3093945fa9effd483177707a7cdbece) - **chore:** clean-up [(#17439)](https://github.com/stdlib-js/stdlib/pull/17439) _(by Philipp Burckhardt)_
 -   [`8f62240`](https://github.com/stdlib-js/stdlib/commit/8f622403b8f6ff3781a17dc7ceb077e341e91aa3) - **docs:** clean-up [(#16084)](https://github.com/stdlib-js/stdlib/pull/16084) _(by Philipp Burckhardt)_
 -   [`af3cf68`](https://github.com/stdlib-js/stdlib/commit/af3cf68ec186df864909428b0b2febae7e5d92cb) - **test:** migrate `stats/base/dists/gamma/logpdf` to ULP-based assertions [(#15255)](https://github.com/stdlib-js/stdlib/pull/15255) _(by Athan Reines)_
 -   [`cae5335`](https://github.com/stdlib-js/stdlib/commit/cae53357950b4c389b0020878c268995cd79d222) - **docs:** propagate develop fixes to sibling packages [(#12736)](https://github.com/stdlib-js/stdlib/pull/12736) _(by Philipp Burckhardt)_
